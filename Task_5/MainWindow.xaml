@@ -1,0 +1,52 @@
+﻿<Window x:Class="Task_5.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Task_5"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <Button Name="btnTransparency" Content="Прозорість" Grid.Row="0" Grid.Column="0" Height="30" Margin="5" Click="btnTransparency_Click" />
+        <Button Name="btnColor"  Content="Колір тла" Grid.Row="0" Grid.Column="1" Height="30" Margin="5" Click="btnColor_Click"/>
+        <Button Name="btnHelloWorld"  Content="Привіт світ!" Grid.Row="0" Grid.Column="2" Height="30" Margin="5" Click="btnHelloWorld_Click"/>
+
+        <!-- Чекбокси -->
+        <CheckBox Name="CheckBoxTransparency"  Content="Cупермегакнопка поглинає Прозорість" Grid.Row="1" Grid.Column="0" Margin="5" Checked="CheckBoxTransparency_Checked" Unchecked="CheckBoxTransparency_Unchecked"/>
+        <CheckBox Name="CheckBoxColor" Content="Cупермегакнопка поглинає Колір тла" Grid.Row="1" Grid.Column="1" Margin="5" Checked="CheckBoxColor_Checked" Unchecked="CheckBoxColor_Unchecked"/>
+        <CheckBox Name="CheckBoxHelloWorld" Content="Cупермегакнопка поглинає Привіт світ!" Grid.Row="1" Grid.Column="2" Margin="5" Checked="CheckBoxHelloWorld_Checked" Unchecked="CheckBoxHelloWorld_Unchecked"/>
+
+        <!-- Велика кнопка -->
+        <Button 
+            Content="Cупермегакнопка"
+            Grid.Row="2"
+            Grid.Column="0"
+            Grid.ColumnSpan="3"
+            Height="60"
+            Margin="30" 
+            Name="btnSuperMega"
+            ToolTip="Cупермегакнопка: натисніть для виконання всіх дій"
+            HorizontalAlignment="Stretch"
+            VerticalAlignment="Center"
+            Padding="8"
+            Cursor="Hand"
+            AutomationProperties.Name="Cупермегакнопка"
+            AutomationProperties.HelpText="Об'єднує дії Прозорість, Колір тла та Привіт світ"
+            Click="btnSuperMega_Click"/>
+
+    </Grid>
+
+</Window>

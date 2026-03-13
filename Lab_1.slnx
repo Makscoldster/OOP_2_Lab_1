@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="Lab_1/Lab_1/Lab_1.csproj" />
+  <Project Path="Lab_1/Task_1/Task_1.csproj" />
+  <Project Path="Lab_1/Task_2/Task_2.csproj" />
+  <Project Path="Lab_1/Task_3/Task_3.csproj" Id="385bf0e0-484d-4c41-be3c-bdbe41f86af4" />
+  <Project Path="Lab_1/Task_4/Task_4.csproj" Id="232e011a-7c12-4342-afcf-5431ffe5a01c" />
+  <Project Path="Task_5/Task_5.csproj" Id="80ea0aae-2b5a-4c6e-b506-a5868ad417ba" />
+  <Project Path="Task_6/Task_6.csproj" Id="d3dc9300-5e42-49a4-aea1-ed8ec16f4264" />
+</Solution>
